@@ -1,7 +1,7 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "setup": "https://github.com/gezeiten27sicherheit-netizen/Riptide-download/raw/main/Riptide-Setup.exe",
-  "size": 77145661,
-  "sha256": "05ed2d2f0994a81a1e6bd1411e1a465472bf7ba400e4b77713b36cd443e9303d",
-  "notes": "Radialmenue: Icons, kurze Namen und mehr Animation"
+  "size": 77380584,
+  "sha256": "dd451d0a9219a8b64645791d91fe1b27b4d771f2bf226c4dd0201fc4a6ec0de9",
+  "notes": "Vulkan: Motion Blur, Impact Frames, Hitboxen, Blockumriss und Cosmetics laufen jetzt auch in 26.2"
 }
