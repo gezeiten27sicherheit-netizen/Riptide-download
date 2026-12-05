@@ -1,7 +1,7 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "setup": "https://github.com/gezeiten27sicherheit-netizen/Riptide-download/raw/main/Riptide-Setup.exe",
-  "size": 78159694,
-  "sha256": "54f44e190bd0dc95d480d6d16999ff0b0114694d82bc581746daec7d77c9ee21",
-  "notes": "Neu: Ingame-Marktplatz fuer Texture-Packs, Shader und Datapacks; Radialmenue fluessiger; View Bobbing abschaltbar"
+  "size": 78180117,
+  "sha256": "c842cfecea097e20b736c770685cbbeef34358cfa3a5d6ab2e385380ec3a1519",
+  "notes": "Riptide Online: Freunde, Capes fuer alle Riptide-Spieler und Orbit-Statistiken"
 }
