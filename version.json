@@ -1,7 +1,7 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "setup": "https://github.com/gezeiten27sicherheit-netizen/Riptide-download/raw/main/Riptide-Setup.exe",
-  "size": 77380584,
-  "sha256": "dd451d0a9219a8b64645791d91fe1b27b4d771f2bf226c4dd0201fc4a6ec0de9",
-  "notes": "Vulkan: Motion Blur, Impact Frames, Hitboxen, Blockumriss und Cosmetics laufen jetzt auch in 26.2"
+  "size": 78159694,
+  "sha256": "54f44e190bd0dc95d480d6d16999ff0b0114694d82bc581746daec7d77c9ee21",
+  "notes": "Neu: Ingame-Marktplatz fuer Texture-Packs, Shader und Datapacks; Radialmenue fluessiger; View Bobbing abschaltbar"
 }
