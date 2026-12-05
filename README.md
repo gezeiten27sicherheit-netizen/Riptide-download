@@ -1,9 +1,15 @@
 # Riptide Client – Download
 
-**[⬇ Launcher für Windows herunterladen](https://github.com/gezeiten27sicherheit-netizen/Riptide-download/raw/main/Riptide-Launcher-Windows.jar)**
+## ⬇ [Riptide für Windows herunterladen (ZIP, Java ist dabei)](https://github.com/gezeiten27sicherheit-netizen/Riptide-download/raw/main/Riptide-Client-Windows.zip)
 
-Start: Doppelklick oder `java -jar Riptide-Launcher-Windows.jar` (Java 21 nötig).
-Die Mods für alle Versionen sind im Launcher schon eingebaut.
+1. ZIP komplett entpacken (Rechtsklick › Alle extrahieren).
+2. Im Ordner **„Riptide starten.bat“** doppelklicken.
 
-Nur die Mod (für einen eigenen Fabric-`mods`-Ordner, Fabric API nötig):
-1.21.1 · 1.21.4 · 1.21.5 · 1.21.8 · 1.21.11 · 26.2 – siehe `riptide-mod-*.jar`.
+Du musst nichts installieren – Java steckt im Ordner `java`.
+Falls Windows „Der Computer wurde geschützt“ zeigt: „Weitere Informationen“ › „Trotzdem ausführen“.
+
+---
+
+Für Fortgeschrittene:
+- `Riptide-Launcher-Windows.jar` – nur der Launcher, wenn du schon Java 21+ hast.
+- `riptide-mod-*.jar` – nur die Mod für einen eigenen Fabric-`mods`-Ordner.
