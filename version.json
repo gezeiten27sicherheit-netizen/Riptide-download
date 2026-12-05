@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "setup": "https://github.com/gezeiten27sicherheit-netizen/Riptide-download/raw/main/Riptide-Setup.exe",
-  "size": 77143937,
-  "sha256": "e67bb3a1d0e904cf310fff39988332bf694594562cecd338ac88f19cdc60356c",
-  "notes": "Auto-Update: neue Versionen mit einem Klick installieren"
+  "size": 77145661,
+  "sha256": "05ed2d2f0994a81a1e6bd1411e1a465472bf7ba400e4b77713b36cd443e9303d",
+  "notes": "Radialmenue: Icons, kurze Namen und mehr Animation"
 }
