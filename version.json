@@ -1,7 +1,7 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "setup": "https://github.com/gezeiten27sicherheit-netizen/Riptide-download/raw/main/Riptide-Setup.exe",
-  "size": 78219159,
-  "sha256": "d05d91fb3f1ab4d15cc854a9bd43da99038163f9cc4452e128651c55f11bca92",
-  "notes": "Riptide-Logo vor den Namen aller Riptide-Spieler"
+  "size": 78385356,
+  "sha256": "0e6d0f8d6939847321ae336d08226fa25ad7d198c2d208ebf320b985fb3717cd",
+  "notes": "Server-Profile: eigene Module, Tasten und Minecraft-Optionen pro Server"
 }
