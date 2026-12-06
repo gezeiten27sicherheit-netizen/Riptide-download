@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "setup": "https://github.com/gezeiten27sicherheit-netizen/Riptide-download/raw/main/Riptide-Setup.exe",
-  "size": 78180117,
-  "sha256": "c842cfecea097e20b736c770685cbbeef34358cfa3a5d6ab2e385380ec3a1519",
-  "notes": "Riptide Online: Freunde, Capes fuer alle Riptide-Spieler und Orbit-Statistiken"
+  "size": 78219159,
+  "sha256": "d05d91fb3f1ab4d15cc854a9bd43da99038163f9cc4452e128651c55f11bca92",
+  "notes": "Riptide-Logo vor den Namen aller Riptide-Spieler"
 }
