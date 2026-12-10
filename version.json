@@ -1,7 +1,10 @@
 {
-  "version": "1.0.7",
-  "setup": "https://github.com/gezeiten27sicherheit-netizen/Riptide-download/raw/main/Riptide-Setup.exe",
-  "size": 78385356,
-  "sha256": "0e6d0f8d6939847321ae336d08226fa25ad7d198c2d208ebf320b985fb3717cd",
-  "notes": "Server-Profile: eigene Module, Tasten und Minecraft-Optionen pro Server"
+  "version": "1.0.8",
+  "setup": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
+  "size": 78736000,
+  "sha256": "581e24ee4e4ac8921bcc666a2b103f057bcc11a5c63bdeedd5a8c9e54d222263",
+  "notes": "Neue Startseite, Self-Update, Block-1-Module, Discord-Toasts, Welt hosten, neue Cosmetics, ESC-Menues",
+  "jar": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
+  "jarSize": 62236130,
+  "jarSha256": "080fa2f5d8233a2cb836554096f79ae47beb43b5d8739d00719351014847f54d"
 }
