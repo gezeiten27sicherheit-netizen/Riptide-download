@@ -1,10 +1,10 @@
 {
-  "version": "1.0.10",
-  "setup": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-  "size": 82358776,
-  "sha256": "21f8506f963540f587c4e8408d84b3e78962d818117677a52334c4716ba1008d",
-  "notes": "Update-Funktion zuverlaessiger; neues Design, Freunde und Chat, Aufnahmen und Replays, neuer Riptide-Online-Server",
-  "jar": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-  "jarSize": 62270641,
-  "jarSha256": "6182225b8ce82877719cba4330c2f8dd4f8bfaf875438d3b4ac206dd08c2f76b"
+    "version":  "1.0.11",
+    "setup":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
+    "size":  82517727,
+    "sha256":  "abae3e9860eb3f850c9e0d3b556ba9fcc057c27d0b627f1c5c1b9a688f8cef05",
+    "notes":  "Welt teilen ueber den Riptide-Server und Freunde ins Spiel einladen (Taste J)",
+    "jar":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
+    "jarSize":  62293174,
+    "jarSha256":  "559f740f39dccf937a9e281e967759050343fea051f0a4619f9bf188ec2bd489"
 }
