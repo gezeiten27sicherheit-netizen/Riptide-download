@@ -1,10 +1,10 @@
 {
-  "version": "1.0.13",
-  "setup": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-  "size": 81595496,
-  "sha256": "370003f43aea5c0b6876c0be2e478eb364ab126675d4719c44da6623f2ecb41c",
-  "notes": "Eigener Himmel: goldene Skybox als Preset (Modus Gold)",
-  "jar": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-  "jarSize": 77744219,
-  "jarSha256": "21cadfe2ffe36d240fe6f18ec58749d46024dd20f534f0cf78ed525dd1f1a5d0"
+    "version":  "1.0.14",
+    "setup":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
+    "size":  85179779,
+    "sha256":  "ab98c5900308cf41810f016e8de92aedd90feab90b4f3c95de706cac20863b9a",
+    "notes":  "Laptop-Modus beim Welt-Teilen (Sichtweite 8, Simulation 6, hoechstens 4 Gaeste), Riptide-Symbol im Protokollfenster",
+    "jar":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
+    "jarSize":  77749205,
+    "jarSha256":  "a999011bd5ec6abd70ca2bd500b5bc7b4f8c5bd530db637e286044e721553d8f"
 }
