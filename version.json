@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.11",
-    "setup":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-    "size":  82517727,
-    "sha256":  "abae3e9860eb3f850c9e0d3b556ba9fcc057c27d0b627f1c5c1b9a688f8cef05",
-    "notes":  "Welt teilen ueber den Riptide-Server und Freunde ins Spiel einladen (Taste J)",
-    "jar":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-    "jarSize":  62293174,
-    "jarSha256":  "559f740f39dccf937a9e281e967759050343fea051f0a4619f9bf188ec2bd489"
+  "version": "1.0.12",
+  "setup": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
+  "size": 78918161,
+  "sha256": "aa206b51b04f167d6d8b910d939725620eee063f8ee201de42ac55e3cc81edcf",
+  "notes": "Eigener Himmel: Farben, Animation und Skybox aus Bildern",
+  "jar": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
+  "jarSize": 62356078,
+  "jarSha256": "356b3969a031dece52c58d3952f6eb4776133ee10f7d561b8e85bf5429dd64d9"
 }
