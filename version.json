@@ -1,10 +1,10 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "setup": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-  "size": 78918161,
-  "sha256": "aa206b51b04f167d6d8b910d939725620eee063f8ee201de42ac55e3cc81edcf",
-  "notes": "Eigener Himmel: Farben, Animation und Skybox aus Bildern",
+  "size": 81595496,
+  "sha256": "370003f43aea5c0b6876c0be2e478eb364ab126675d4719c44da6623f2ecb41c",
+  "notes": "Eigener Himmel: goldene Skybox als Preset (Modus Gold)",
   "jar": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-  "jarSize": 62356078,
-  "jarSha256": "356b3969a031dece52c58d3952f6eb4776133ee10f7d561b8e85bf5429dd64d9"
+  "jarSize": 77744219,
+  "jarSha256": "21cadfe2ffe36d240fe6f18ec58749d46024dd20f534f0cf78ed525dd1f1a5d0"
 }
