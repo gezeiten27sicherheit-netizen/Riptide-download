@@ -1,10 +1,10 @@
 {
-  "version": "1.0.14",
+  "version": "1.0.15",
   "setup": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-  "size": 81597169,
-  "sha256": "9661b93aa73b8d4985b1c99a09a0a2f1049ded54738d32faa33c4f488aa5c475",
-  "notes": "Login-Fix: Anmeldung im Browser per Code als Alternative",
+  "size": 81576151,
+  "sha256": "0283162050c6c0909033d54548181f84e6f80009f63c278d00f8ae3dba8c9850",
+  "notes": "Login-Fix (Browser-Code), Laptop-Modus, Gold-Skybox",
   "jar": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-  "jarSize": 77745052,
-  "jarSha256": "26fd88296252338fa68cc33ac34178971bd9e3a26efb8e2e67e616f94aeff3d1"
+  "jarSize": 77749916,
+  "jarSha256": "aeaa201eb0b8a36f132b59da649d0ddf06dd3729a2b486249753579318b4f454"
 }
