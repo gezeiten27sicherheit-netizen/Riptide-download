@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.14",
-    "setup":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-    "size":  85179779,
-    "sha256":  "ab98c5900308cf41810f016e8de92aedd90feab90b4f3c95de706cac20863b9a",
-    "notes":  "Laptop-Modus beim Welt-Teilen (Sichtweite 8, Simulation 6, hoechstens 4 Gaeste), Riptide-Symbol im Protokollfenster",
-    "jar":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-    "jarSize":  77749205,
-    "jarSha256":  "a999011bd5ec6abd70ca2bd500b5bc7b4f8c5bd530db637e286044e721553d8f"
+  "version": "1.0.14",
+  "setup": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
+  "size": 81597169,
+  "sha256": "9661b93aa73b8d4985b1c99a09a0a2f1049ded54738d32faa33c4f488aa5c475",
+  "notes": "Login-Fix: Anmeldung im Browser per Code als Alternative",
+  "jar": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
+  "jarSize": 77745052,
+  "jarSha256": "26fd88296252338fa68cc33ac34178971bd9e3a26efb8e2e67e616f94aeff3d1"
 }
