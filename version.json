@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.16",
+    "version":  "1.0.17",
     "display":  "1.0.0",
     "setup":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-    "size":  87100731,
-    "sha256":  "4176006cce0307ee0bf64dfaa793441fc19d0f3b2042687a9f0f33b27fd62290",
-    "notes":  "Training mit 13 Modi und Carpet-Bots, Inventar-Editor, Boxen um HUD-Module schaltbar, Riptide Atmospherics fuer Forever-Welt, neues Startmenue",
+    "size":  85340246,
+    "sha256":  "21c5c665ed826d1a322703d52e81f91599cbade41803e6a77ee7278dbcc0c42a",
+    "notes":  "Modul-Baukasten und Modul-Markt, Spieler-Menue (Taste H), neuer Zoom, HUD-Einrasten und Andocken, Pixelschrift, ViaFabricPlus fuer andere Server-Versionen",
     "jar":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-    "jarSize":  80477326,
-    "jarSha256":  "b581112935801ce4bf44faa9e54c8f731538fd7b5ac5a842befb8c42a297e4a8"
+    "jarSize":  65598198,
+    "jarSha256":  "6624e473a2c5ec223c79c27f0ef7be23222e7d224b22f099b11d2fe60eb1bc94"
 }
