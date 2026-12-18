@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.17",
+    "version":  "1.0.18",
     "display":  "1.0.0",
     "setup":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-    "size":  85340246,
-    "sha256":  "21c5c665ed826d1a322703d52e81f91599cbade41803e6a77ee7278dbcc0c42a",
-    "notes":  "Modul-Baukasten und Modul-Markt, Spieler-Menue (Taste H), neuer Zoom, HUD-Einrasten und Andocken, Pixelschrift, ViaFabricPlus fuer andere Server-Versionen",
+    "size":  85341334,
+    "sha256":  "e7134a76f8c9362e25f1b11a38e5a20c707d5a0946ab01c3d9aec15bb9558745",
+    "notes":  "Atmospherics: Dampf ausschalten entfernt jetzt auch den Nebel nach Regen",
     "jar":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-    "jarSize":  65598198,
-    "jarSha256":  "6624e473a2c5ec223c79c27f0ef7be23222e7d224b22f099b11d2fe60eb1bc94"
+    "jarSize":  65598250,
+    "jarSha256":  "2cc53cbb78417c2ce12cff1f72a0b17c271bfa05ed7ea51c38b548f2b1c74e85"
 }
