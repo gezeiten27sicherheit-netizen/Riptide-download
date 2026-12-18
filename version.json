@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.19",
+    "version":  "1.0.20",
     "display":  "1.0.0",
     "setup":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-    "size":  85342647,
-    "sha256":  "abc121294c138f58af3699177ee461e9b0027f542e1cb6c414c9a9b24c5c78db",
-    "notes":  "Hinweise im Radialmenü, warum ein Modul gerade nicht wirkt; Atmospherics: Nebel-Regler schaltet allen Dunst ab, Partikel auch bei Partikel: Minimal",
+    "size":  85366737,
+    "sha256":  "2c1a5ebcbb460b9a1438880bfa4af4342805940683bf958a16012a2bd09accd3",
+    "notes":  "Login-Fix fuer neue Konten, weisser Schein, Motion-Blur beim Scrollen, Fenster ohne Windows-Leiste, Einstellungen scrollbar, neues Modul Totem-Pops",
     "jar":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-    "jarSize":  65601917,
-    "jarSha256":  "15b1185891e6cccb4995a6fb6306329f1caba74de595d0d6a54c22231ce3856d"
+    "jarSize":  65618872,
+    "jarSha256":  "432a484e8342fb1c4a48bf47a3cfd0eafe8e06b9baec9ef399f4d322389326d8"
 }
