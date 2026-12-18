@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.18",
+    "version":  "1.0.19",
     "display":  "1.0.0",
     "setup":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-    "size":  85341334,
-    "sha256":  "e7134a76f8c9362e25f1b11a38e5a20c707d5a0946ab01c3d9aec15bb9558745",
-    "notes":  "Atmospherics: Dampf ausschalten entfernt jetzt auch den Nebel nach Regen",
+    "size":  85342647,
+    "sha256":  "abc121294c138f58af3699177ee461e9b0027f542e1cb6c414c9a9b24c5c78db",
+    "notes":  "Hinweise im Radialmenü, warum ein Modul gerade nicht wirkt; Atmospherics: Nebel-Regler schaltet allen Dunst ab, Partikel auch bei Partikel: Minimal",
     "jar":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-    "jarSize":  65598250,
-    "jarSha256":  "2cc53cbb78417c2ce12cff1f72a0b17c271bfa05ed7ea51c38b548f2b1c74e85"
+    "jarSize":  65601917,
+    "jarSha256":  "15b1185891e6cccb4995a6fb6306329f1caba74de595d0d6a54c22231ce3856d"
 }
