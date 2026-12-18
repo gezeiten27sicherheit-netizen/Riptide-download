@@ -1,0 +1,807 @@
+{
+ "version": 1,
+ "modules": [
+  {
+   "id": "koords-richtung",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Koords + Richtung",
+    "description": "Deine Position und Blickrichtung in einer Zeile. Praktisch zum Bauen und um Freunden zu sagen, wo du bist.",
+    "icon": "compass",
+    "text": "{x} {y} {z} · {richtung}"
+   }
+  },
+  {
+   "id": "nether-koords",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Nether-Koords",
+    "description": "Rechnet deine Position auf den Nether um (x/8, z/8). So baust du Portale genau an der richtigen Stelle.",
+    "icon": "flag",
+    "text": "Nether: {nx} {nz}"
+   }
+  },
+  {
+   "id": "uhr-tag",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Uhr & Spieltag",
+    "description": "Echte Uhrzeit und der aktuelle Minecraft-Tag. Gut fuer lange Sessions.",
+    "icon": "clock",
+    "text": "{zeit} · Tag {tag}"
+   }
+  },
+  {
+   "id": "biom",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Biom-Anzeige",
+    "description": "Zeigt das Biom unter deinen Fuessen - ideal beim Suchen nach bestimmten Biomen.",
+    "icon": "leaf",
+    "text": "Biom: {biom}"
+   }
+  },
+  {
+   "id": "hand-item",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Item in der Hand",
+    "description": "Name des Items, das du gerade haeltst.",
+    "icon": "pickup",
+    "text": "Hand: {item}"
+   }
+  },
+  {
+   "id": "server-ping",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Server & Ping",
+    "description": "Serveradresse und dein aktueller Ping in Millisekunden.",
+    "icon": "ping",
+    "text": "{server} · {ping} ms"
+   }
+  },
+  {
+   "id": "pvp-info",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "PvP-Info",
+    "description": "Leben, Hunger und Klicks pro Sekunde auf einen Blick - fuer Kaempfe gemacht.",
+    "icon": "px:16:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Hh4o/x4eKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Hh4o//////8eHigAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Hh4o//////+cwv//Hh4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Hh4o//////+cwv//Hh4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Hh4o//////+cwv//Hh4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Hh4o//////+cwv//Hh4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8eHigAAAAAAAAAAAAAAAD/Hh4o//////+cwv//Hh4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Hh4o/x4eKAAAAAD/Hh4o//////+cwv//Hh4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8eHij/Hh4o//////+cwv//Hh4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Hh4o/4taK/8eHij/Hh4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Hh4o/4taK/+LWiv/Hh4o/x4eKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Hh4o/4taK/+LWiv/Hh4oAAAAAAAAAAD/Hh4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/Hh4o/4taK/+LWiv/Hh4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/x4eKP8eHij/Hh4oAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+    "text": "❤ {leben}  ☕ {hunger}  {cps} CPS",
+    "hudIcon": 1
+   }
+  },
+  {
+   "id": "fps-ping",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "FPS & Ping",
+    "description": "Die zwei wichtigsten Zahlen kompakt nebeneinander.",
+    "icon": "fps",
+    "text": "{fps} FPS · {ping} ms"
+   }
+  },
+  {
+   "id": "cps-zaehler",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "CPS-Zaehler",
+    "description": "Klicks pro Sekunde, gross und deutlich.",
+    "icon": "mouse",
+    "text": "{cps} CPS"
+   }
+  },
+  {
+   "id": "status-block",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Status-Block",
+    "description": "Drei Zeilen: dein Name, FPS und Biom. Zeigt, wie mehrere Zeilen mit \\n gehen.",
+    "icon": "px:16:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/ekoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/ekoA///CGv96SgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/3pKAP//whr/ekoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/3pKAP//whr//8Ia///CGv96SgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/ekoA/3pKAP96SgD/ekoA/3pKAP96SgD//8Ia///3sP//whr/ekoA/3pKAP96SgD/ekoA/3pKAP96SgAAAAAAAAAAAP96SgD//8Ia///CGv//whr//8Ia///3sP//97D//8Ia///CGv//whr//8Ia///CGv96SgAAAAAAAAAAAAAAAAAAAAAA/3pKAP//whr//8Ia///CGv//whr///ew///CGv//whr//8Ia///CGv//whr/ekoAAAAAAAAAAAAAAAAAAAAAAAAAAAD/ekoA///CGv//whr//8Ia///CGv//whr//8Ia///CGv96SgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP96SgD//8Ia///CGv//whr//8Ia///CGv96SgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP96SgD//8Ia///CGv//whr/ekoA///CGv//whr//8Ia/3pKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/ekoA///CGv//whr/ekoAAAAAAP96SgD//8Ia///CGv96SgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/ekoA///CGv//whr/ekoAAAAAAAAAAAAAAAAA/3pKAP//whr//8Ia/3pKAAAAAAAAAAAAAAAAAAAAAAAAAAAA/3pKAP//whr/ekoAAAAAAAAAAAAAAAAAAAAAAAAAAAD/ekoA///CGv96SgAAAAAAAAAAAAAAAAAAAAAAAAAAAP96SgD/ekoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP96SgD/ekoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+    "text": "{name}\\n{fps} FPS\\n{biom}",
+    "hudIcon": 2
+   }
+  },
+  {
+   "id": "koords-klein",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Koords (kompakt)",
+    "description": "Nur die drei Zahlen, ohne Schnickschnack.",
+    "icon": "pin",
+    "text": "{x}, {y}, {z}"
+   }
+  },
+  {
+   "id": "leben-hunger",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Leben & Hunger",
+    "description": "Leben und Hunger als Zahlen, fuer Survival.",
+    "icon": "px:16:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP9aCgr/WgoK/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAA/1oKCv9aCgr/WgoKAAAAAAAAAAAAAAAAAAAAAP9aCgr/4CQk/+AkJP/gJCT/WgoKAAAAAAAAAAAAAAAA/1oKCv/gJCT/4CQk/+AkJP9aCgoAAAAAAAAAAP9aCgr/4CQk/+AkJP//mpr/4CQk/+AkJP9aCgoAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAD/WgoK/+AkJP//mpr//5qa/+AkJP/gJCT/4CQk/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP9aCgoAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/WgoKAAAAAP9aCgr/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAD/WgoK/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP9aCgr/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/WgoK/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP9aCgr/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+    "text": "Leben {leben} · Hunger {hunger}",
+    "hudIcon": 1
+   }
+  },
+  {
+   "id": "blickrichtung",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Blickrichtung",
+    "description": "Nur die Himmelsrichtung, in die du schaust.",
+    "icon": "compass",
+    "text": "Blick: {richtung}"
+   }
+  },
+  {
+   "id": "server-name",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Server-Name",
+    "description": "Zeigt, auf welchem Server du gerade spielst - gut fuer Videos.",
+    "icon": "globe",
+    "text": "{server}"
+   }
+  },
+  {
+   "id": "streamer-zeile",
+   "author": "Riptide",
+   "spec": {
+    "type": "TEXT",
+    "name": "Streamer-Zeile",
+    "description": "Name, Server und Uhrzeit in einer Zeile - perfekt fuer Aufnahmen.",
+    "icon": "video",
+    "text": "{name} · {server} · {zeit}"
+   }
+  },
+  {
+   "id": "wenig-leben",
+   "author": "Riptide",
+   "spec": {
+    "type": "WARN",
+    "name": "Wenig-Leben-Warnung",
+    "description": "Blinkt gross in der Mitte und piept, sobald du unter 3 Herzen faellst.",
+    "icon": "px:16:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP9aCgr/WgoK/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAA/1oKCv9aCgr/WgoKAAAAAAAAAAAAAAAAAAAAAP9aCgr/4CQk/+AkJP/gJCT/WgoKAAAAAAAAAAAAAAAA/1oKCv/gJCT/4CQk/+AkJP9aCgoAAAAAAAAAAP9aCgr/4CQk/+AkJP//mpr/4CQk/+AkJP9aCgoAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAD/WgoK/+AkJP//mpr//5qa/+AkJP/gJCT/4CQk/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP9aCgoAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/WgoKAAAAAP9aCgr/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAD/WgoK/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP9aCgr/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/WgoK/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP9aCgr/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+    "text": "! WENIG LEBEN ({leben}) !",
+    "condition": "HEALTH",
+    "threshold": 6,
+    "sound": true
+   }
+  },
+  {
+   "id": "hunger-warnung",
+   "author": "Riptide",
+   "spec": {
+    "type": "WARN",
+    "name": "Hunger-Warnung",
+    "description": "Erinnert dich ans Essen, bevor du nicht mehr sprinten kannst.",
+    "icon": "food",
+    "text": "Iss was! Hunger: {hunger}",
+    "condition": "FOOD",
+    "threshold": 7,
+    "sound": true
+   }
+  },
+  {
+   "id": "werkzeug-warnung",
+   "author": "Riptide",
+   "spec": {
+    "type": "WARN",
+    "name": "Werkzeug-Warnung",
+    "description": "Warnt, bevor dein Werkzeug oder deine Waffe kaputtgeht (unter 10 % Haltbarkeit).",
+    "icon": "wrench",
+    "text": "Werkzeug fast kaputt!",
+    "condition": "DURABILITY",
+    "threshold": 10,
+    "sound": true
+   }
+  },
+  {
+   "id": "fast-tot",
+   "author": "Riptide",
+   "spec": {
+    "type": "WARN",
+    "name": "Fast-Tot-Alarm",
+    "description": "Nur noch 1,5 Herzen: lauter Alarm, damit du sofort fliehst oder isst.",
+    "icon": "skull",
+    "text": "FLIEH! {leben} Leben",
+    "condition": "HEALTH",
+    "threshold": 3,
+    "sound": true
+   }
+  },
+  {
+   "id": "essen-jetzt",
+   "author": "Riptide",
+   "spec": {
+    "type": "WARN",
+    "name": "Essen-JETZT",
+    "description": "Sehr wenig Hunger - ohne Ton, nur grosser Text.",
+    "icon": "food",
+    "text": "Hunger {hunger} - jetzt essen",
+    "condition": "FOOD",
+    "threshold": 4,
+    "sound": false
+   }
+  },
+  {
+   "id": "werkzeug-kritisch",
+   "author": "Riptide",
+   "spec": {
+    "type": "WARN",
+    "name": "Werkzeug kritisch",
+    "description": "Unter 3 % Haltbarkeit: letzter Hinweis vor dem Zerbrechen.",
+    "icon": "zap",
+    "text": "GLEICH KAPUTT!",
+    "condition": "DURABILITY",
+    "threshold": 3,
+    "sound": true
+   }
+  },
+  {
+   "id": "taste-gg",
+   "author": "Riptide",
+   "spec": {
+    "type": "KEY",
+    "name": "GG-Taste",
+    "description": "Num 1 schreibt \"gg\" in den Chat. Taste laesst sich nach dem Holen im Baukasten aendern.",
+    "icon": "chat",
+    "text": "gg",
+    "key": 321
+   }
+  },
+  {
+   "id": "taste-home",
+   "author": "Riptide",
+   "spec": {
+    "type": "KEY",
+    "name": "Home-Taste",
+    "description": "Num 2 sendet /home.",
+    "icon": "flag",
+    "text": "/home",
+    "key": 322
+   }
+  },
+  {
+   "id": "taste-spawn",
+   "author": "Riptide",
+   "spec": {
+    "type": "KEY",
+    "name": "Spawn-Taste",
+    "description": "Num 3 sendet /spawn.",
+    "icon": "globe",
+    "text": "/spawn",
+    "key": 323
+   }
+  },
+  {
+   "id": "taste-hallo",
+   "author": "Riptide",
+   "spec": {
+    "type": "KEY",
+    "name": "Hallo-Taste",
+    "description": "Num 4 begruesst alle im Chat.",
+    "icon": "smile",
+    "text": "Hallo zusammen!",
+    "key": 324
+   }
+  },
+  {
+   "id": "taste-sethome",
+   "author": "Riptide",
+   "spec": {
+    "type": "KEY",
+    "name": "Sethome-Taste",
+    "description": "Num 5 setzt dein Home an der aktuellen Stelle.",
+    "icon": "pin",
+    "text": "/sethome",
+    "key": 325
+   }
+  },
+  {
+   "id": "taste-koords-teilen",
+   "author": "Riptide",
+   "spec": {
+    "type": "KEY",
+    "name": "Koords teilen",
+    "description": "Num 6 schickt deine Position in den Chat - Platzhalter werden eingesetzt.",
+    "icon": "compass",
+    "text": "Ich bin bei {x} {y} {z} ({biom})",
+    "key": 326
+   }
+  },
+  {
+   "id": "taste-afk",
+   "author": "Riptide",
+   "spec": {
+    "type": "KEY",
+    "name": "AFK-Taste",
+    "description": "Num 7 sagt Bescheid, dass du kurz weg bist.",
+    "icon": "hourglass",
+    "text": "Bin kurz AFK, gleich zurueck!",
+    "key": 327
+   }
+  },
+  {
+   "id": "taste-back",
+   "author": "Riptide",
+   "spec": {
+    "type": "KEY",
+    "name": "Back-Taste",
+    "description": "Num 8 sendet /back (zurueck zum letzten Ort, wenn der Server das kann).",
+    "icon": "refresh",
+    "text": "/back",
+    "key": 328
+   }
+  },
+  {
+   "id": "motion-blur",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Motion Blur",
+    "description": "Weiche Bewegungsunschaerfe: jedes Bild wird mit dem letzten gemischt. Der Staerke-Regler bestimmt, wie lang die Schlieren sind.",
+    "icon": "wind",
+    "code": "// Motion Blur: neues Bild mit dem letzten Ergebnis mischen\nvoid main() {\n    vec3 now = texture(scene, uv).rgb;\n    vec3 old = texture(prev, uv).rgb;\n    color = vec4(mix(now, old, 0.82 * strength), 1.0);\n}",
+    "strength": 70
+   }
+  },
+  {
+   "id": "vignette",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Vignette",
+    "description": "Dunkelt die Bildraender ab, wie bei einer echten Kamera. Lenkt den Blick in die Mitte.",
+    "icon": "eye",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    float d = length((uv - 0.5) * vec2(resolution.x / resolution.y, 1.0));\n    float v = smoothstep(0.45, 1.0, d);\n    color = vec4(c * (1.0 - v * 0.85 * strength), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "graustufen",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Graustufen",
+    "description": "Schwarz-Weiss-Look. Mit dem Regler auch nur leicht entsaettigt.",
+    "icon": "image",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    color = vec4(mix(c, vec3(lum(c)), strength), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "film-koernung",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Film-Koernung",
+    "description": "Feines, flimmerndes Rauschen wie auf altem Film.",
+    "icon": "video",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    float n = hash(uv * resolution + fract(time) * 137.0) - 0.5;\n    color = vec4(c + n * 0.16 * strength, 1.0);\n}",
+    "strength": 60
+   }
+  },
+  {
+   "id": "chromatische-aberration",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Farbsaum",
+    "description": "Chromatische Aberration: Rot und Blau laufen zum Rand hin auseinander - Linsen-Look.",
+    "icon": "layers",
+    "code": "void main() {\n    vec2 off = (uv - 0.5) * 0.012 * strength;\n    float r = texture(scene, uv + off).r;\n    float g = texture(scene, uv).g;\n    float b = texture(scene, uv - off).b;\n    color = vec4(r, g, b, 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "saettigung",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Kraeftige Farben",
+    "description": "Hebt die Saettigung an - alles wirkt bunter und frischer.",
+    "icon": "palette",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    color = vec4(clamp(mix(vec3(lum(c)), c, 1.0 + 0.8 * strength), 0.0, 1.0), 1.0);\n}",
+    "strength": 50
+   }
+  },
+  {
+   "id": "sepia",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Sepia",
+    "description": "Warmer Altes-Foto-Look in Braun.",
+    "icon": "camera",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    vec3 s = vec3(dot(c, vec3(0.393, 0.769, 0.189)),\n                  dot(c, vec3(0.349, 0.686, 0.168)),\n                  dot(c, vec3(0.272, 0.534, 0.131)));\n    color = vec4(mix(c, min(s, 1.0), strength), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "retro-pixel",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Retro-Pixel",
+    "description": "Grobe Pixel wie bei alten Konsolen. Staerke = Pixelgroesse.",
+    "icon": "grid",
+    "code": "void main() {\n    float size = mix(1.0, 10.0, strength);\n    vec2 cell = texel * size;\n    vec2 p = (floor(uv / cell) + 0.5) * cell;\n    color = vec4(texture(scene, p).rgb, 1.0);\n}",
+    "strength": 40
+   }
+  },
+  {
+   "id": "comic-umrisse",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Comic-Umrisse",
+    "description": "Schwarze Kanten um alles (Sobel-Filter) - wirkt gezeichnet.",
+    "icon": "brush",
+    "code": "float l(vec2 o) { return lum(texture(scene, uv + o * texel).rgb); }\nvoid main() {\n    float gx = -l(vec2(-1, -1)) - 2.0 * l(vec2(-1, 0)) - l(vec2(-1, 1))\n               + l(vec2(1, -1)) + 2.0 * l(vec2(1, 0)) + l(vec2(1, 1));\n    float gy = -l(vec2(-1, -1)) - 2.0 * l(vec2(0, -1)) - l(vec2(1, -1))\n               + l(vec2(-1, 1)) + 2.0 * l(vec2(0, 1)) + l(vec2(1, 1));\n    float e = clamp(length(vec2(gx, gy)) * 2.5, 0.0, 1.0);\n    vec3 c = texture(scene, uv).rgb;\n    color = vec4(mix(c, vec3(0.0), e * strength), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "bloom",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Leuchten (Bloom)",
+    "description": "Helle Stellen strahlen weich nach aussen - Fackeln, Lava und Himmel leuchten.",
+    "icon": "sun",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    vec3 glow = vec3(0.0);\n    for (int i = 0; i < 16; i++) {\n        float a = float(i) * 0.3927;\n        float r = 3.0 + float(i % 4) * 3.0;\n        vec3 s = texture(scene, uv + vec2(cos(a), sin(a)) * r * texel).rgb;\n        glow += max(s - 0.65, 0.0);\n    }\n    color = vec4(c + glow / 16.0 * 2.5 * strength, 1.0);\n}",
+    "strength": 70
+   }
+  },
+  {
+   "id": "invertiert",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Invertiert",
+    "description": "Kehrt alle Farben um - wie ein Negativ.",
+    "icon": "refresh",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    color = vec4(mix(c, 1.0 - c, strength), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "nachtsicht",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Nachtsicht",
+    "description": "Gruenes Nachtsichtgeraet mit Rauschen und dunklem Rand.",
+    "icon": "eye",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    float l = pow(lum(c), 0.6) * 1.4;\n    l += (hash(uv * resolution + time) - 0.5) * 0.12;\n    float v = 1.0 - smoothstep(0.35, 0.75, length(uv - 0.5));\n    vec3 ns = vec3(0.15, 1.0, 0.25) * l * v;\n    color = vec4(mix(c, ns, strength), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "warm",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Warmer Filter",
+    "description": "Leicht orange Toene, wie Abendsonne.",
+    "icon": "sun",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    color = vec4(mix(c, c * vec3(1.08, 0.98, 0.82), strength), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "kalt",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Kalter Filter",
+    "description": "Blaue, kuehle Toene - passt zu Schnee und Hoehlen.",
+    "icon": "cloud",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    color = vec4(mix(c, c * vec3(0.86, 0.97, 1.12), strength), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "crt-scanlines",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Roehren-TV",
+    "description": "Dunkle Zeilen und leicht gewoelbtes Bild wie ein alter Fernseher.",
+    "icon": "video",
+    "code": "void main() {\n    vec2 p = uv - 0.5;\n    p *= 1.0 + dot(p, p) * 0.12 * strength;\n    p += 0.5;\n    if (p.x < 0.0 || p.y < 0.0 || p.x > 1.0 || p.y > 1.0) { color = vec4(0.0, 0.0, 0.0, 1.0); return; }\n    vec3 c = texture(scene, p).rgb;\n    float line = 0.82 + 0.18 * sin(p.y * resolution.y * 3.14159);\n    color = vec4(mix(c, c * line, strength), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "wackeln",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Schwindelig",
+    "description": "Das Bild wabert langsam hin und her. Nur zum Spass!",
+    "icon": "wave",
+    "code": "void main() {\n    vec2 p = uv;\n    p.x += sin(uv.y * 12.0 + time * 2.0) * 0.006 * strength;\n    p.y += cos(uv.x * 10.0 + time * 1.7) * 0.006 * strength;\n    vec3 c = texture(scene, p).rgb;\n    vec3 old = texture(prev, uv).rgb;\n    color = vec4(mix(c, old, 0.4 * strength), 1.0);\n}",
+    "strength": 60
+   }
+  },
+  {
+   "id": "schaerfen",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Schaerfer",
+    "description": "Macht Kanten und Texturen knackiger (Unscharf-Maskieren).",
+    "icon": "target",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    vec3 blur = (texture(scene, uv + vec2(texel.x, 0.0)).rgb + texture(scene, uv - vec2(texel.x, 0.0)).rgb\n               + texture(scene, uv + vec2(0.0, texel.y)).rgb + texture(scene, uv - vec2(0.0, texel.y)).rgb) * 0.25;\n    color = vec4(clamp(c + (c - blur) * 1.5 * strength, 0.0, 1.0), 1.0);\n}",
+    "strength": 60
+   }
+  },
+  {
+   "id": "kontrast",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Mehr Kontrast",
+    "description": "Dunkles dunkler, Helles heller.",
+    "icon": "sliders",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    color = vec4(clamp((c - 0.5) * (1.0 + 0.6 * strength) + 0.5, 0.0, 1.0), 1.0);\n}",
+    "strength": 50
+   }
+  },
+  {
+   "id": "traumschleier",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Traumschleier",
+    "description": "Weicher, leuchtender Schleier ueber allem - verträumt.",
+    "icon": "sparkle",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    vec3 b = vec3(0.0);\n    for (int x = -2; x <= 2; x++)\n        for (int y = -2; y <= 2; y++)\n            b += texture(scene, uv + vec2(x, y) * texel * 3.0).rgb;\n    b /= 25.0;\n    color = vec4(mix(c, max(c, b) * 1.08, 0.6 * strength), 1.0);\n}",
+    "strength": 70
+   }
+  },
+  {
+   "id": "waermebild",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Waermebild",
+    "description": "Wie eine Waermekamera: dunkel = blau, hell = gelb/rot.",
+    "icon": "zap",
+    "code": "vec3 heat(float t) {\n    return clamp(vec3(1.5 * t - 0.25, 1.5 - abs(2.0 * t - 1.2) * 1.5, 1.0 - 2.0 * t), 0.0, 1.0);\n}\nvoid main() {\n    vec3 c = texture(scene, uv).rgb;\n    color = vec4(mix(c, heat(lum(c)), strength), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "poster",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Poster-Look",
+    "description": "Weniger Farbstufen - wirkt wie gemalt oder gedruckt.",
+    "icon": "palette",
+    "code": "void main() {\n    vec3 c = texture(scene, uv).rgb;\n    float levels = mix(16.0, 4.0, strength);\n    color = vec4(floor(c * levels + 0.5) / levels, 1.0);\n}",
+    "strength": 60
+   }
+  },
+  {
+   "id": "tilt-shift",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Miniatur (Tilt-Shift)",
+    "description": "Oben und unten unscharf - die Welt sieht aus wie ein kleines Modell.",
+    "icon": "camera",
+    "code": "void main() {\n    float amount = smoothstep(0.15, 0.5, abs(uv.y - 0.5)) * strength;\n    vec3 sum = vec3(0.0);\n    for (int i = -4; i <= 4; i++)\n        for (int j = -4; j <= 4; j++)\n            sum += texture(scene, uv + vec2(i, j) * texel * 2.5 * amount).rgb;\n    vec3 c = sum / 81.0;\n    color = vec4(clamp(mix(vec3(lum(c)), c, 1.25), 0.0, 1.0), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "unterwasser",
+   "author": "Riptide",
+   "spec": {
+    "type": "EFFECT",
+    "name": "Unterwasser",
+    "description": "Blaugruene Farbe und sanftes Wabern, als waerst du im Meer.",
+    "icon": "wave",
+    "code": "void main() {\n    vec2 p = uv + vec2(sin(uv.y * 20.0 + time * 1.5), cos(uv.x * 18.0 + time)) * 0.003 * strength;\n    vec3 c = texture(scene, p).rgb;\n    color = vec4(mix(c, c * vec3(0.55, 0.9, 1.05) + vec3(0.0, 0.03, 0.06), strength), 1.0);\n}",
+    "strength": 100
+   }
+  },
+  {
+   "id": "session-timer",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Session-Timer",
+    "description": "Zeigt, wie lange du schon spielst (seit dem Einschalten des Skripts).",
+    "icon": "hourglass",
+    "code": "-- Laeuft seit dem Start des Skripts\nlocal start = clock()\n\nfunction hud()\n  local s = math.floor(clock() - start)\n  return string.format(\"Session %d:%02d:%02d\", math.floor(s / 3600), math.floor(s / 60) % 60, s % 60)\nend"
+   }
+  },
+  {
+   "id": "tacho",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Tacho",
+    "description": "Deine Geschwindigkeit in Bloecken pro Sekunde - mit Hoechstwert.",
+    "icon": "gauge",
+    "code": "local best = 0\n\nfunction tick()\n  if player.speed > best then best = player.speed end\nend\n\nfunction hud()\n  return string.format(\"%.1f B/s  (max %.1f)\", player.speed, best)\nend"
+   }
+  },
+  {
+   "id": "distanz",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Distanz-Zaehler",
+    "description": "Zaehlt, wie viele Bloecke du insgesamt gelaufen bist.",
+    "icon": "run",
+    "code": "local total, lx, lz = 0, nil, nil\n\nfunction tick()\n  if lx then\n    local d = math.sqrt((player.x - lx) ^ 2 + (player.z - lz) ^ 2)\n    if d < 20 then total = total + d end -- Teleports nicht mitzaehlen\n  end\n  lx, lz = player.x, player.z\nend\n\nfunction hud()\n  if total >= 1000 then return string.format(\"Gelaufen: %.2f km\", total / 1000) end\n  return string.format(\"Gelaufen: %d Bloecke\", math.floor(total))\nend"
+   }
+  },
+  {
+   "id": "lebensbalken",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Lebens-Balken",
+    "description": "Dein Leben als Balken aus Zeichen statt Herzen.",
+    "icon": "px:16:AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP9aCgr/WgoK/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAA/1oKCv9aCgr/WgoKAAAAAAAAAAAAAAAAAAAAAP9aCgr/4CQk/+AkJP/gJCT/WgoKAAAAAAAAAAAAAAAA/1oKCv/gJCT/4CQk/+AkJP9aCgoAAAAAAAAAAP9aCgr/4CQk/+AkJP//mpr/4CQk/+AkJP9aCgoAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAD/WgoK/+AkJP//mpr//5qa/+AkJP/gJCT/4CQk/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP9aCgoAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/WgoKAAAAAP9aCgr/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAD/WgoK/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP9aCgr/4CQk/+AkJP/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/1oKCv/gJCT/4CQk/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAD/WgoK/+AkJP/gJCT/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP9aCgr/4CQk/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/1oKCgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+    "code": "function hud()\n  local hp = math.floor(player.health + 0.5)\n  local max = math.floor(player.maxHealth + 0.5)\n  return \"[\" .. string.rep(\"|\", hp) .. string.rep(\".\", math.max(0, max - hp)) .. \"] \" .. hp .. \"/\" .. max\nend"
+   }
+  },
+  {
+   "id": "fall-warner",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Fall-Warner",
+    "description": "Piept und warnt, wenn du tief faellst (ab ca. 8 Bloecken).",
+    "icon": "zap",
+    "code": "local topY, warned = nil, false\n\nfunction tick()\n  if player.onGround then\n    topY, warned = player.y, false\n  elseif topY and topY - player.y > 8 and not warned then\n    warned = true\n    sound(\"bass\")\n  end\nend\n\nfunction hud()\n  if topY and not player.onGround and topY - player.y > 4 then\n    return string.format(\"FALL! %.0f Bloecke\", topY - player.y)\n  end\n  return \"\"\nend"
+   }
+  },
+  {
+   "id": "pomodoro",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Pomodoro-Timer",
+    "description": "25 Minuten spielen, 5 Minuten Pause - mit Ton und Nachricht.",
+    "icon": "clock",
+    "code": "local work, pause = 25 * 60, 5 * 60\nlocal start, resting = clock(), false\n\nfunction tick()\n  local len = resting and pause or work\n  if clock() - start >= len then\n    resting = not resting\n    start = clock()\n    sound(\"level\")\n    say(resting and \"Pause! 5 Minuten durchatmen.\" or \"Weiter geht's!\")\n  end\nend\n\nfunction hud()\n  local len = resting and pause or work\n  local left = math.max(0, math.floor(len - (clock() - start)))\n  return string.format(\"%s %02d:%02d\", resting and \"Pause\" or \"Fokus\", math.floor(left / 60), left % 60)\nend"
+   }
+  },
+  {
+   "id": "kompass-leiste",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Kompass-Leiste",
+    "description": "Eine Kompass-Leiste wie in Survival-Spielen: N, O, S, W wandern mit deinem Blick.",
+    "icon": "compass",
+    "code": "local names = { [0] = \"S\", [45] = \"SW\", [90] = \"W\", [135] = \"NW\", [180] = \"N\", [225] = \"NO\", [270] = \"O\", [315] = \"SO\" }\n\nfunction hud()\n  local yaw = player.yaw % 360\n  local out = \"\"\n  for i = -6, 6 do\n    local a = (math.floor(yaw / 15 + 0.5) * 15 + i * 15) % 360\n    local n = names[a]\n    if i == 0 then out = out .. \"[\" .. (n or \"|\") .. \"]\"\n    else out = out .. (n or \"·\") end\n    out = out .. \" \"\n  end\n  return out\nend"
+   }
+  },
+  {
+   "id": "afk-anzeige",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "AFK-Anzeige",
+    "description": "Merkt, wenn du dich laenger nicht bewegst, und zeigt die AFK-Zeit.",
+    "icon": "hourglass",
+    "code": "local lx, ly, lz, still = 0, 0, 0, clock()\n\nfunction tick()\n  if math.abs(player.x - lx) + math.abs(player.y - ly) + math.abs(player.z - lz) > 0.05 then\n    still = clock()\n  end\n  lx, ly, lz = player.x, player.y, player.z\nend\n\nfunction hud()\n  local s = math.floor(clock() - still)\n  if s < 60 then return \"\" end\n  return string.format(\"AFK seit %d:%02d\", math.floor(s / 60), s % 60)\nend"
+   }
+  },
+  {
+   "id": "wuerfel",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Wuerfel",
+    "description": "Num 9 wuerfelt eine Zahl von 1 bis 6 und sagt sie nur dir.",
+    "icon": "cube",
+    "code": "function on_key()\n  local n = math.random(1, 6)\n  say(\"Du wuerfelst: \" .. n)\n  sound(n == 6 and \"level\" or \"pling\")\nend",
+    "key": 329
+   }
+  },
+  {
+   "id": "hunger-erinnerung",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Hunger-Erinnerung",
+    "description": "Einmalige Nachricht mit Ton, wenn dein Hunger unter 8 faellt.",
+    "icon": "food",
+    "code": "local warned = false\n\nfunction tick()\n  if player.food < 8 and not warned then\n    warned = true\n    sound(\"bell\")\n    say(\"Du hast Hunger (\" .. player.food .. \"/20) - Zeit zu essen!\")\n  elseif player.food >= 14 then\n    warned = false\n  end\nend"
+   }
+  },
+  {
+   "id": "portal-rechner",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Portal-Rechner",
+    "description": "Zeigt im Nether die Oberwelt-Koords und umgekehrt - je nachdem, wo du bist.",
+    "icon": "flag",
+    "code": "function hud()\n  if player.dimension == \"the_nether\" then\n    return string.format(\"Oberwelt: %d %d\", math.floor(player.x * 8), math.floor(player.z * 8))\n  end\n  return string.format(\"Nether: %d %d\", math.floor(player.x / 8), math.floor(player.z / 8))\nend"
+   }
+  },
+  {
+   "id": "fps-graph",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "FPS-Verlauf",
+    "description": "Die letzten Sekunden FPS als kleiner Balken-Graph.",
+    "icon": "graph",
+    "code": "local bars = { \"▁\", \"▂\", \"▃\", \"▄\", \"▅\", \"▆\", \"▇\", \"█\" }\nlocal hist, t = {}, 0\n\nfunction tick()\n  t = t + 1\n  if t % 10 ~= 0 then return end\n  table.insert(hist, game.fps)\n  if #hist > 20 then table.remove(hist, 1) end\nend\n\nfunction hud()\n  local max = 1\n  for _, v in ipairs(hist) do if v > max then max = v end end\n  local s = \"\"\n  for _, v in ipairs(hist) do s = s .. bars[math.max(1, math.ceil(v / max * 8))] end\n  return game.fps .. \" FPS \" .. s\nend"
+   }
+  },
+  {
+   "id": "hoehen-rekord",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Hoehen-Rekord",
+    "description": "Merkt sich, wie hoch und wie tief du heute warst.",
+    "icon": "rocket",
+    "code": "local hi, lo = -9999, 9999\n\nfunction tick()\n  hi = math.max(hi, player.y)\n  lo = math.min(lo, player.y)\nend\n\nfunction hud()\n  return string.format(\"Hoch %d · Tief %d\", math.floor(hi), math.floor(lo))\nend"
+   }
+  },
+  {
+   "id": "schritte",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Schrittzaehler",
+    "description": "Zaehlt grob deine Schritte (ca. 1 Schritt pro 0,8 Bloecke am Boden).",
+    "icon": "run",
+    "code": "local dist, lx, lz = 0, nil, nil\n\nfunction tick()\n  if lx and player.onGround then\n    local d = math.sqrt((player.x - lx) ^ 2 + (player.z - lz) ^ 2)\n    if d < 2 then dist = dist + d end\n  end\n  lx, lz = player.x, player.z\nend\n\nfunction hud()\n  return math.floor(dist / 0.8) .. \" Schritte\"\nend"
+   }
+  },
+  {
+   "id": "reaktionstest",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Reaktionstest",
+    "description": "Num 0 starten, warten bis 'JETZT!' kommt, dann nochmal Num 0 druecken. Misst deine Reaktion.",
+    "icon": "target",
+    "code": "local state, goAt, result = \"idle\", 0, \"\"\n\nfunction on_key()\n  if state == \"idle\" then\n    state, goAt, result = \"wait\", clock() + 1.5 + math.random() * 3, \"\"\n  elseif state == \"wait\" then\n    state, result = \"idle\", \"Zu frueh!\"\n  elseif state == \"go\" then\n    result = string.format(\"%d ms\", math.floor((clock() - goAt) * 1000))\n    state = \"idle\"\n  end\nend\n\nfunction tick()\n  if state == \"wait\" and clock() >= goAt then\n    state = \"go\"\n    sound(\"pling\")\n  end\nend\n\nfunction hud()\n  if state == \"wait\" then return \"Warte ...\" end\n  if state == \"go\" then return \"JETZT!\" end\n  if result ~= \"\" then return \"Reaktion: \" .. result end\n  return \"\"\nend",
+    "key": 320
+   }
+  },
+  {
+   "id": "sprint-zeit",
+   "author": "Riptide",
+   "spec": {
+    "type": "SCRIPT",
+    "name": "Sprint-Statistik",
+    "description": "Wie viel Prozent der Zeit du sprintest und schleichst.",
+    "icon": "sneak",
+    "code": "local total, sprint, sneak = 0, 0, 0\n\nfunction tick()\n  total = total + 1\n  if player.sprinting then sprint = sprint + 1 end\n  if player.sneaking then sneak = sneak + 1 end\nend\n\nfunction hud()\n  if total == 0 then return \"\" end\n  return string.format(\"Sprint %d%% · Schleichen %d%%\", math.floor(sprint * 100 / total), math.floor(sneak * 100 / total))\nend"
+   }
+  }
+ ]
+}
