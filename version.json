@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.20",
-    "display":  "1.0.0",
-    "setup":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-    "size":  85366737,
-    "sha256":  "2c1a5ebcbb460b9a1438880bfa4af4342805940683bf958a16012a2bd09accd3",
-    "notes":  "Login-Fix fuer neue Konten, weisser Schein, Motion-Blur beim Scrollen, Fenster ohne Windows-Leiste, Einstellungen scrollbar, neues Modul Totem-Pops",
-    "jar":  "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-    "jarSize":  65618872,
-    "jarSha256":  "432a484e8342fb1c4a48bf47a3cfd0eafe8e06b9baec9ef399f4d322389326d8"
+    "version": "1.0.21",
+    "display": "1.0.0",
+    "setup": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
+    "size": 85386494,
+    "sha256": "1a033ba23edb34680f964cf8eeab32a21f50c1ebd99ee8476529f7b649e9575c",
+    "notes": "Cosmetics und Emotes fuer andere Riptide-Spieler sichtbar, fremde Capes (OptiFine, MinecraftCapes, LabyMod), eigenes Pausenmenue, Download-Karte, HUD Freunde online",
+    "jar": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
+    "jarSize": 65141742,
+    "jarSha256": "392021658f5493fb3157d12a1d06770a8a9feb4519dfb47983521527ce190e72"
 }
