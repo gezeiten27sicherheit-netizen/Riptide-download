@@ -1,11 +1,11 @@
 {
-    "version": "1.0.21",
+    "version": "1.0.22",
     "display": "1.0.0",
     "setup": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-    "size": 85386494,
-    "sha256": "1a033ba23edb34680f964cf8eeab32a21f50c1ebd99ee8476529f7b649e9575c",
-    "notes": "Cosmetics und Emotes fuer andere Riptide-Spieler sichtbar, fremde Capes (OptiFine, MinecraftCapes, LabyMod), eigenes Pausenmenue, Download-Karte, HUD Freunde online",
+    "size": 81850027,
+    "sha256": "25662f173f1352fd04d5ece54db83145e9f8156b4abeab6ebaaa980b882249cf",
+    "notes": "Aufnahmen und Replay-Editor, Video-Export mit Kamerafahrten, Skin-Editor in der Wardrobe",
     "jar": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-    "jarSize": 65141742,
-    "jarSha256": "392021658f5493fb3157d12a1d06770a8a9feb4519dfb47983521527ce190e72"
+    "jarSize": 65247261,
+    "jarSha256": "c33eb2dd3464055ab6babc55da4348cee6192ff09f61504403a87b63e266dd32"
 }
