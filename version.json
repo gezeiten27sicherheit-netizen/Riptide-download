@@ -1,11 +1,11 @@
 {
-    "version": "1.0.22",
+    "version": "1.0.23",
     "display": "1.0.0",
     "setup": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Setup.exe",
-    "size": 81850027,
-    "sha256": "25662f173f1352fd04d5ece54db83145e9f8156b4abeab6ebaaa980b882249cf",
-    "notes": "Aufnahmen und Replay-Editor, Video-Export mit Kamerafahrten, Skin-Editor in der Wardrobe",
+    "size": 87685116,
+    "sha256": "0c6b826a9826d089a5c61f331809a36488c8f3ddfb22a3dc971f91de80fae599",
+    "notes": "Neues Modul Vanilla-Partikel: Partikel trotz Texture Pack in Vanilla-Optik",
     "jar": "https://raw.githubusercontent.com/gezeiten27sicherheit-netizen/Riptide-download/main/Riptide-Launcher-Windows.jar",
-    "jarSize": 65247261,
-    "jarSha256": "c33eb2dd3464055ab6babc55da4348cee6192ff09f61504403a87b63e266dd32"
+    "jarSize": 81120568,
+    "jarSha256": "c61331e4bb649d7465229598c9685ce6b03aa936728df8eee379808147f2983c"
 }
